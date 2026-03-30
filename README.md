@@ -3,6 +3,9 @@
 This project implements an automated navigation system within the ViZDoom environment. It covers path generation and simulation tasks using high-performance Python libraries and is managed using the `uv` package manager.
 
 ## Overview
+DEMO:  https://drive.google.com/file/d/1T-ZMDzM6UZLHsu7VhV_1ZG3M80ielumo/view
+
+
 
 The goal of this project is to develop a bot capable of navigating 3D environments in Doom. The project is split into two primary tasks:
 * **Task 1:** Path generation logic and basic simulation to follow the path.
